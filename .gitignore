@@ -1,5 +1,6 @@
 # Python environment
 .venv/
+.venv-label/
 __pycache__/
 
 # Heavy ML files: keep these on your PC only
